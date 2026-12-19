@@ -107,7 +107,7 @@ export default function CheckoutPage() {
             <div className="flex items-baseline justify-between mb-2">
               <h2 className="text-2xl font-bold text-gray-900">Founder's Access</h2>
               <div className="text-right">
-                <div className="text-3xl font-bold text-primary-600">$147</div>
+                <div className="text-3xl font-bold text-primary-600">$297</div>
                 <div className="text-sm text-gray-500">One-time payment</div>
               </div>
             </div>
@@ -172,7 +172,7 @@ export default function CheckoutPage() {
             disabled={loading}
             className="btn btn-primary w-full text-lg py-4"
           >
-            {loading ? 'Processing...' : 'Unlock Full Access - $147'}
+            {loading ? 'Processing...' : 'Unlock Full Access - $297'}
           </button>
 
           <p className="text-center text-sm text-gray-500 mt-4">
