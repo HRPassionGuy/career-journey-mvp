@@ -128,7 +128,7 @@ export default function SignUpPage() {
         {/* Info Box */}
         <div className="mt-6 bg-blue-50 border border-blue-200 rounded-lg p-4">
           <p className="text-sm text-gray-700 text-center">
-            💡 After signing in, unlock full access for <span className="font-bold">$147</span> to get all 5 modules
+            💡 After signing in, unlock full access for <span className="font-bold">$297</span> to get all 5 modules
           </p>
         </div>
       </div>
