@@ -119,7 +119,7 @@ export default function LandingPage() {
                   onClick={() => router.push('/signup')}
                   className="btn btn-primary text-lg px-8 py-4 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all"
                 >
-                  Get Started - $147 →
+                  Get Started - $297 →
                 </button>
                 <button
                   onClick={() => {
@@ -311,7 +311,7 @@ export default function LandingPage() {
                 <h3 className="text-3xl font-bold mb-2">Full System Access</h3>
                 <p className="text-primary-100">50 spots for a limited time</p>
                 <div className="mt-6 flex items-baseline">
-                  <span className="text-6xl font-bold">$147</span>
+                  <span className="text-6xl font-bold">$297</span>
                 </div>
               </div>
 
