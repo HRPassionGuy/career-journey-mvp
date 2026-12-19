@@ -7,7 +7,7 @@ export const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, {
 
 export const MODULE_PRICES = {
   // ONLY THE BUNDLE - Everything else is included
-  bundle_founder: 14700,  // $147 Founder's Access
+  bundle_founder: 29700, // $297 Founder's Access
 } as const
 
 export type ModuleName = keyof typeof MODULE_PRICES
