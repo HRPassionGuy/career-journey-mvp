@@ -45,7 +45,7 @@ export async function POST(req: NextRequest) {
           user_id: userId,
           product_id: 'bundle_founder',
           module_name: 'bundle_founder',
-          amount_paid: session.amount_total || 14700,
+          amount_paid: session.amount_total || 29700,
           stripe_customer_id: session.customer as string,
           stripe_payment_intent_id: session.payment_intent as string,
           status: 'completed'
