@@ -231,7 +231,7 @@ export default function DashboardPage() {
                     🔒 MODULES LOCKED
                   </div>
                   <h3 className="text-2xl md:text-3xl font-bold mb-2">
-                    Unlock Full Access - $147
+                    Unlock Full Access - $297
                   </h3>
                   <p className="text-white/90 mb-2">
                     Get instant access to all 5 modules
@@ -244,7 +244,7 @@ export default function DashboardPage() {
                     <li>✓ Inner Vue Interview Mastery</li>
                   </ul>
                   <div className="flex items-baseline gap-3">
-                    <span className="text-4xl font-bold">$147</span>
+                    <span className="text-4xl font-bold">$297</span>
                     <span className="bg-yellow-400 text-orange-900 px-2 py-1 rounded text-sm font-semibold">
                       Limited-Time Founder's Price
                     </span>
@@ -320,7 +320,7 @@ export default function DashboardPage() {
                     </button>
                   ) : (
                     <button className="btn btn-outline w-full">
-                      🔒 Unlock for $147
+                      🔒 Unlock for $297
                     </button>
                   )}
                 </div>
