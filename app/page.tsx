@@ -233,7 +233,7 @@ export default function LandingPage() {
               {
                 step: '1',
                 title: 'Sign up and unlock access',
-                description: 'Create your account and get instant access to all 5 modules for $147'
+                description: 'Create your account and get instant access to all 5 modules for $297'
               },
               {
                 step: '2',
